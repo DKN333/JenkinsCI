@@ -3,8 +3,8 @@ pipline{
   environment{
     REGISTRY ="localhost:5000"
     IMAGE_NAME="abh-app"
-    PYTHON=""
-    DOCKER=""
+    PYTHON="C:\Users\STUDENT\AppData\Local\Programs\Python\Python313\python.exe"
+    DOCKER="C:\Users\STUDENT\AppData\Local\Programs\DockerDesktop\resources\bin\docker"
   }
   stages{
     stage("1.checkout code"){

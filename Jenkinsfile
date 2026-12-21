@@ -14,7 +14,7 @@ pipeline {
         }
         stage('2. Application Build & Test') {
             steps {
-                bat "\"${PYTHON_PATH}\" app.py"
+                bat "\"${PYTHON_PATH}\" pythonfile.py"
             }
         }
         stage('3. Build & Tag Docker Image') {

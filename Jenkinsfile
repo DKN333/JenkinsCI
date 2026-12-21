@@ -2,7 +2,7 @@ pipeline {
     agent any
     environment {
         REGISTRY = 'localhost:5000'
-        IMAGE_NAME = 'abh-app'
+        IMAGE_NAME = 'abhh-app'
         PYTHON_PATH = "C:\\Users\\STUDENT\\AppData\\Local\\Programs\\Python\\Python313\\python.exe"
         DOCKER_PATH = "C:\\Users\\STUDENT\\AppData\\Local\\Programs\\DockerDesktop\\resources\\bin\\docker"
     }
